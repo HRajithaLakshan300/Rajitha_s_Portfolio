@@ -702,6 +702,24 @@ section {
     border: 1px solid rgba(99, 102, 241, 0.3);
 }
 
+.project-link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+.project-link:hover {
+    color: var(--accent-color);
+    border-bottom-color: var(--accent-color);
+    transform: translateX(5px);
+}
+
 /* Contact Section */
 .contact {
     background: var(--bg-overlay);
